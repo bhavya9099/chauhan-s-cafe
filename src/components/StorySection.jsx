@@ -38,7 +38,7 @@ export default function StorySection({ showReadMore = false }) {
             </div>
             <div className="story-photo-secondary">
               <img
-                src="/images/pastries-spread.jpg"
+                src="/images/bakery-croissant.jpg"
                 alt="Freshly baked cardamom croissant and cinnamon brioche"
               />
             </div>

@@ -13,6 +13,7 @@ import OurStoryPage from './pages/OurStoryPage'
 import AboutUsPage from './pages/AboutUsPage'
 import MenuPage from './pages/MenuPage'
 import ReservePage from './pages/ReservePage'
+import ContactPage from './pages/ContactPage'
 
 function PageTransition({ children }) {
   return (
@@ -183,6 +184,14 @@ export default function App() {
               element={
                 <PageTransition>
                   <ReservePage onNotify={showToast} />
+                </PageTransition>
+              }
+            />
+            <Route
+              path="/contact"
+              element={
+                <PageTransition>
+                  <ContactPage onNotify={showToast} />
                 </PageTransition>
               }
             />

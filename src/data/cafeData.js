@@ -12,6 +12,7 @@ export const MENU_CATEGORIES = [
   { id: 'chai', label: 'House Chai & Matcha' },
   { id: 'cold', label: 'Iced & Cold Brew' },
   { id: 'bakery', label: 'Warm Artisanal Bakery' },
+  { id: 'cheesecake', label: 'Artisanal Cheesecakes' },
   { id: 'brunch', label: 'Cozy Plates & Desserts' },
 ]
 
@@ -53,7 +54,7 @@ export const MENU_ITEMS = [
     description:
       'Slow-simmered single-estate Assam leaf infused with hand-pounded cardamom, star anise, and caramelized milk foam.',
     roast: 'Slow Steeped · Small Kettle',
-    image: '/images/signature-drinks.jpg',
+    image: '/images/chai-masala.jpg',
   },
   {
     id: 'iced-gur-coldbrew',
@@ -66,7 +67,7 @@ export const MENU_ITEMS = [
     description:
       'Low-acidity 18-hour cold brew poured over crystal ice and crowned with a cascading ribbon of lightly salted jaggery sweet cream.',
     roast: 'Dark-Medium · 18h Cold Steep',
-    image: '/images/signature-drinks.jpg',
+    image: '/images/iced-coldbrew.jpg',
   },
   {
     id: 'cardamom-morning-croissant',
@@ -80,7 +81,7 @@ export const MENU_ITEMS = [
     description:
       '27 shatteringly flaky laminated layers brushed with warm cardamom-honey syrup and dusted with toasted crushed pistachios.',
     roast: 'Baked Fresh Every Morning',
-    image: '/images/pastries-spread.jpg',
+    image: '/images/bakery-croissant.jpg',
   },
   {
     id: 'cinnamon-brioche-knot',
@@ -94,7 +95,7 @@ export const MENU_ITEMS = [
     description:
       'Pillow-soft braided brioche swirled with browned butter and Ceylon cinnamon, served warm from our terracotta stone deck oven.',
     roast: 'Served Warm · Pairs with V60',
-    image: '/images/pastries-spread.jpg',
+    image: '/images/cinnamon-brioche.jpg',
   },
   {
     id: 'ceremonial-honey-matcha',
@@ -108,7 +109,7 @@ export const MENU_ITEMS = [
     description:
       'Hand-whisked ceremonial Uji matcha layered gently over warm steamed oat milk and a delicate drizzle of Himalayan wildflower honey.',
     roast: 'Calm Focus · Antioxidant Rich',
-    image: '/images/matcha-chai.jpg',
+    image: '/images/matcha-latte.jpg',
   },
   {
     id: 'hazelnut-mocha-hearth',
@@ -121,7 +122,7 @@ export const MENU_ITEMS = [
     description:
       'Single-origin dark chocolate ganache melted directly into fresh espresso and finished with toasted hazelnut praline crumbs.',
     roast: 'Rich & Velvety · Comfort Cup',
-    image: '/images/latte-pour.jpg',
+    image: '/images/dark-mocha.jpg',
   },
   {
     id: 'saffron-orange-tonic',
@@ -134,7 +135,7 @@ export const MENU_ITEMS = [
     description:
       'Chilled floral espresso floated over crisp artisanal tonic, burnt orange zest, and a sprig of fresh garden rosemary.',
     roast: 'Bright & Sparkling · Afternoon Lift',
-    image: '/images/pour-over.jpg',
+    image: '/images/espresso-tonic.jpg',
   },
   {
     id: 'fig-pistachio-tart',
@@ -148,7 +149,7 @@ export const MENU_ITEMS = [
     description:
       'Caramelized orchard figs nestled into crisp almond shortcrust with warm frangipane and crushed Iranian pistachios.',
     roast: 'Handcrafted Daily · Limited Batch',
-    image: '/images/pastries-spread.jpg',
+    image: '/images/fig-tart.jpg',
   },
   {
     id: 'sourdough-truffle-toast',
@@ -161,7 +162,7 @@ export const MENU_ITEMS = [
     description:
       'Char-grilled 36-hour fermented sourdough topped with whipped lemon ricotta, garlic-thyme cremini mushrooms, and toasted pine nuts.',
     roast: 'Served 8 AM – 6 PM · Vegetarian',
-    image: '/images/hero-cafe.jpg',
+    image: '/images/sourdough-toast.jpg',
   },
   {
     id: 'kashmiri-kahwa-infusion',
@@ -175,7 +176,61 @@ export const MENU_ITEMS = [
     description:
       'Delicate green tea leaves steeped with whole green cardamom, cinnamon bark, golden saffron strands, and slivered almonds.',
     roast: 'Soothing & Floral · Evening Favorite',
-    image: '/images/cozy-nook.jpg',
+    image: '/images/kashmiri-kahwa.jpg',
+  },
+  {
+    id: 'biscoff-speculoos-cheesecake',
+    name: 'Lotus Biscoff Speculoos Cheesecake',
+    category: 'cheesecake',
+    price: 340,
+    temp: 'Chilled',
+    badge: 'Bestseller',
+    notes: 'Crunchy caramelized speculoos · melted Biscoff drizzle · vanilla cream',
+    description:
+      'Velvety slow-baked cream cheese layered over a buttery spiced Biscoff biscuit crust, crowned with warm melted speculoos cookie butter and golden biscuit crumble.',
+    roast: 'Chilled 12h · Pairs with V60 Pour-Over',
+    image: '/images/cheesecake-biscoff.jpg',
+  },
+  {
+    id: 'wild-blueberry-cheesecake',
+    name: 'Wild Mountain Blueberry Cheesecake',
+    category: 'cheesecake',
+    price: 360,
+    temp: 'Chilled',
+    badge: 'Fresh Fruit Glaze',
+    badgeTone: 'sage',
+    notes: 'Simmered wild blueberries · Madagascar vanilla bean · graham crust',
+    description:
+      'Silky New York-style baked cheesecake topped with a rich, glossy compote of whole wild mountain blueberries and fresh lemon zest.',
+    roast: 'Chilled 12h · Pairs with Iced Cold Brew',
+    image: '/images/cheesecake-blueberry.jpg',
+  },
+  {
+    id: 'pista-saffron-cheesecake',
+    name: 'Royal Roasted Pistachio Cheesecake',
+    category: 'cheesecake',
+    price: 380,
+    temp: 'Chilled',
+    badge: 'Signature Luxe',
+    badgeTone: 'sage',
+    notes: 'Iranian pistachio praline · crushed pista · cardamom essence',
+    description:
+      'Creamy slow-set cheesecake infused with fragrant green cardamom and pure pistachio paste, finished with roasted crushed pistachios and saffron cream.',
+    roast: 'Chilled 12h · Pairs with Kashmiri Kahwa',
+    image: '/images/cheesecake-pista.jpg',
+  },
+  {
+    id: 'molten-lava-cookie',
+    name: 'Warm Molten Cookie',
+    category: 'cheesecake',
+    price: 550,
+    temp: 'Warm & Gooey',
+    badge: 'Chef’s Sensation',
+    notes: 'Gooey molten chocolate core · Belgian dark fudge · artisanal dish',
+    description:
+      'A warm, freshly baked deep-chocolate cookie served in an artisanal ceramic bowl, featuring a rich molten fudge center that flows luxuriously with every spoonful.',
+    roast: 'Baked Fresh to Order · Pairs with V60 Pour-Over',
+    image: '/images/molten-cookie.jpg',
   },
 ]
 
@@ -191,7 +246,7 @@ export const MOOD_PAIRINGS = [
     tags: ['Spiced & Comforting', 'Window Nook Favorite', 'Low Caffeine'],
     price: 440,
     menuItemIds: ['kulhad-cardamom-chai', 'cinnamon-brioche-knot'],
-    image: '/images/matcha-chai.jpg',
+    image: '/images/chai-masala.jpg',
   },
   {
     id: 'slow-sunday',
@@ -204,7 +259,7 @@ export const MOOD_PAIRINGS = [
     tags: ['Sweet & Velvety', 'Most Loved Duo', 'Freshly Laminated'],
     price: 490,
     menuItemIds: ['jaggery-cinnamon-latte', 'cardamom-morning-croissant'],
-    image: '/images/pastries-spread.jpg',
+    image: '/images/bakery-croissant.jpg',
   },
   {
     id: 'deep-focus',
@@ -230,7 +285,7 @@ export const MOOD_PAIRINGS = [
     tags: ['Shareable Duo', 'Iced & Cozy', 'Evening Favorite'],
     price: 570,
     menuItemIds: ['iced-gur-coldbrew', 'hazelnut-mocha-hearth'],
-    image: '/images/signature-drinks.jpg',
+    image: '/images/iced-coldbrew.jpg',
   },
 ]
 
@@ -260,7 +315,7 @@ export const GALLERY_ITEMS = [
     description:
       'Glowing marquee bulbs, forest-green pendant shades, and acoustic vinyl playlists as dusk settles in.',
     span: 'span-5',
-    image: '/images/cozy-nook.jpg',
+    image: '/images/reading-nook.jpg',
   },
   {
     id: 'morning-bake',
@@ -269,7 +324,7 @@ export const GALLERY_ITEMS = [
     description:
       'Cardamom croissants, fig tarts, and cinnamon brioche cooling on speckled ceramic platters.',
     span: 'span-4',
-    image: '/images/pastries-spread.jpg',
+    image: '/images/cinnamon-brioche.jpg',
   },
   {
     id: 'slow-drip',
@@ -287,7 +342,7 @@ export const GALLERY_ITEMS = [
     description:
       'Stone-ground Uji matcha microfoam and cascading iced jaggery cold brew clouds.',
     span: 'span-4',
-    image: '/images/matcha-chai.jpg',
+    image: '/images/espresso-tonic.jpg',
   },
 ]
 
@@ -330,28 +385,28 @@ export const SEATING_NOOKS = [
     name: 'Sunlit Window Nook',
     detail: 'Plush linen banquette · 1–3 guests',
     vibe: 'Golden morning rays & quiet reading',
-    image: '/images/hero-cafe.jpg',
+    image: '/images/reading-nook.jpg',
   },
   {
     id: 'espresso-bar',
     name: 'Slow Brew Counter',
     detail: 'Watch baristas craft pour-overs · 1–2 guests',
     vibe: 'Warm aromas & barista conversations',
-    image: '/images/latte-pour.jpg',
+    image: '/images/pour-over.jpg',
   },
   {
     id: 'garden-patio',
     name: 'Botanical Courtyard',
     detail: 'Olive trees & fairy lights · 2–6 guests',
     vibe: 'Breezy dappled shade & pet-friendly',
-    image: '/images/pour-over.jpg',
+    image: '/images/hero-cafe.jpg',
   },
   {
     id: 'hearth-lounge',
     name: 'Velvet Hearth Lounge',
     detail: 'Warm low armchairs & vinyl · 2–5 guests',
     vibe: 'Candlelit dusk & unhurried evenings',
-    image: '/images/cozy-nook.jpg',
+    image: '/images/dark-mocha.jpg',
   },
 ]
 
@@ -380,7 +435,7 @@ export const STORY_TIMELINE = [
     caption: 'Tactile warmth in every detail',
     description:
       'We partnered with local studio potters to throw every mug and pastry plate by hand—creating speckled earthy ceramics that keep your coffee warm in your palms.',
-    image: '/images/pastries-spread.jpg',
+    image: '/images/chai-masala.jpg',
   },
   {
     year: '2023',
@@ -396,7 +451,7 @@ export const STORY_TIMELINE = [
     caption: 'Morning pours to candlelit vinyl',
     description:
       'Chauhan’s Cafe has grown into a cherished daily ritual—where readers, dreamers, neighbors, and coffee lovers gather without ever feeling rushed.',
-    image: '/images/cozy-nook.jpg',
+    image: '/images/reading-nook.jpg',
   },
 ]
 
@@ -421,7 +476,7 @@ export const CRAFT_STEPS = [
       'Never scorched, never rushed. Our 12-minute caramelization curve unlocks toasted hazelnut, jaggery sweetness, and velvety cocoa notes tailored for both pour-overs and oat lattes.',
     metric: '12 min',
     metricLabel: 'Slow Roast Curve',
-    image: '/images/latte-pour.jpg',
+    image: '/images/dark-mocha.jpg',
   },
   {
     id: 'bake',
@@ -432,7 +487,7 @@ export const CRAFT_STEPS = [
       'Our pastry team laminates cultured French butter dough over three days, baking cardamom croissants, fig tarts, and brown-butter brioche fresh before the doors open.',
     metric: '27',
     metricLabel: 'Flaky Butter Layers',
-    image: '/images/pastries-spread.jpg',
+    image: '/images/bakery-croissant.jpg',
   },
   {
     id: 'serve',
@@ -454,7 +509,7 @@ export const TEAM_MEMBERS = [
     favoriteCup: 'Ratnagiri Estate V60',
     quote: 'Good coffee shouldn’t feel intimidating—it should feel like an old friend.',
     bio: 'Trained across estates in Karnataka and Melbourne, Aarav oversees every roast profile and curates our acoustic vinyl collection.',
-    image: '/images/latte-pour.jpg',
+    image: '/images/pour-over.jpg',
   },
   {
     name: 'Kavya Chauhan',
@@ -462,7 +517,7 @@ export const TEAM_MEMBERS = [
     favoriteCup: 'Spiced Jaggery Oat Latte',
     quote: 'If the lane doesn’t smell like warm cardamom by 7 AM, we’re running late.',
     bio: 'A classically trained viennoiserie baker blending European lamination craft with comforting Indian spices like green elaichi and saffron.',
-    image: '/images/pastries-spread.jpg',
+    image: '/images/cinnamon-brioche.jpg',
   },
   {
     name: 'Rohan Mehta',
@@ -470,7 +525,7 @@ export const TEAM_MEMBERS = [
     favoriteCup: 'Forest Honey Matcha',
     quote: 'Precision in the pour, warmth in the smile.',
     bio: 'Obsessed with water chemistry, ceremonial matcha whisking, and perfecting our slow-simmered hearth masala chai.',
-    image: '/images/matcha-chai.jpg',
+    image: '/images/matcha-latte.jpg',
   },
 ]
 

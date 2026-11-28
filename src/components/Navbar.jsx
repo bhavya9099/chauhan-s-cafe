@@ -10,6 +10,7 @@ const NAV_LINKS = [
   { label: 'About Us', to: '/about-us' },
   { label: 'Menu', to: '/menu' },
   { label: 'Reserve', to: '/reserve' },
+  { label: 'Contact', to: '/contact' },
 ]
 
 export default function Navbar({ vibe, onToggleVibe, trayCount, onOpenTray }) {
@@ -34,8 +35,21 @@ export default function Navbar({ vibe, onToggleVibe, trayCount, onOpenTray }) {
               className="brand-mark"
               whileHover={{ rotate: -10, scale: 1.07 }}
               transition={{ type: 'spring', stiffness: 320, damping: 18 }}
+              style={{
+                width: '36px',
+                height: '36px',
+                minWidth: '36px',
+                minHeight: '36px',
+                maxWidth: '36px',
+                maxHeight: '36px',
+                borderRadius: '50%',
+                aspectRatio: '1 / 1',
+                flexShrink: 0,
+                display: 'grid',
+                placeItems: 'center',
+              }}
             >
-              <Coffee size={19} strokeWidth={2.2} />
+              <Coffee size={18} strokeWidth={2.2} />
             </motion.span>
             <span className="brand-text-wrap">
               <span className="brand-name">Chauhan’s Cafe</span>

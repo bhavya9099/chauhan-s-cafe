@@ -26,7 +26,7 @@ export default function ReservePage({ onNotify }) {
         accent="cozy corner."
         handwritten="sunlit mornings, quiet reading & candlelit evenings"
         subtitle="Choose from our sunlit linen window nook, interactive slow-brew counter, olive-shaded botanical courtyard, or velvet hearth lounge—we’ll have your table warm and ready."
-        image="/images/cozy-nook.jpg"
+        image="/images/reading-nook.jpg"
       />
 
       {/* Visual Seating Nooks Showcase */}

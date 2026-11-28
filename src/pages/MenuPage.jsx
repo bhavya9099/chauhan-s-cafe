@@ -46,7 +46,7 @@ export default function MenuPage({ onAddToTray, onAddPairing }) {
         accent="spiced chai & warm bakes."
         handwritten="oat, almond & farm-fresh A2 milk always available"
         subtitle="Explore our complete seasonal menu—from 18-hour cold brews and Chikmagalur pour-overs to hand-laminated 7 AM cardamom croissants and all-day sourdough tartines."
-        image="/images/pastries-spread.jpg"
+        image="/images/cinnamon-brioche.jpg"
       />
 
       <section className="section section-surface">

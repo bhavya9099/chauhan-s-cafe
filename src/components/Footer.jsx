@@ -63,6 +63,9 @@ export default function Footer({ onNotify }) {
               <li>
                 <Link to="/reserve">Reserve a Nook</Link>
               </li>
+              <li>
+                <Link to="/contact">Contact Us</Link>
+              </li>
             </ul>
           </div>
 
